@@ -1,0 +1,28 @@
+{
+  "inventory": [
+    {
+      "MaterialTitle": {
+        "Name": "NEGATIVE VOLT. REGULATOR",
+        "PN": "LM7912CT",
+        "MF": "TI"
+      },
+      "MID": "MID20394",
+      "MD": "LM7912CT is negative voltage reulator for fixed output.\r\n\r\n• Output voltage: Fixed -12V (typically ~4% tolerance)\n• Max output current: 1.5A\n• Dropout voltage: Up to ~1.1V (at 1A)\n• Max input voltage: Up to -35V on standard TI/National spec sheets (check distributor/listing limits before designing)\n• Quiescent current: ~1.5 mA\n• Ripple rejection (PSRR): ~70 dB at 120 Hz\n• Operating junction temp: 0°C to +125°C\n• Built-in protection: Short-circuit/current limiting, safe-area protection, and thermal shutdown\n",
+      "MT": "Electronic Material",
+      "MQNT": 12,
+      "MCost": 269.0,
+      "MQATG": "#CLASS_0",
+      "ML": "150",
+      "MDS": "https://docs.google.com/viewerng/viewer?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmylab2025%2FMID20394%2Fmain%2FLM7912CT.pdf",
+      "MAF1": "",
+      "MAF2": "",
+      "MAF3": "",
+      "MAF4": "",
+      "MAF5": "",
+      "MR": "",
+      "MaterialImages": [
+        "https://raw.githubusercontent.com/mylab2025/MID20394/main/IMG_20261219_144532.jpg"
+      ]
+    }
+  ]
+}
